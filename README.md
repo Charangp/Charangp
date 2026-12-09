@@ -153,6 +153,6 @@ Answers questions about German administrative documents using multilingual embed
   <img src="https://raw.githubusercontent.com/Charangp/Charangp/output/snake.svg" alt="contribution snake" />
 </picture>
 
-<sub>💡 Hiring for AI & Digitalization? Let's talk: <a href="mailto:charansaimasters@gmail.com">charansaimasters@gmail.com</a></sub>
+<sub>💡 Hiring for AI Engineer Let's talk: <a href="mailto:charansaimasters@gmail.com">charansaimasters@gmail.com</a></sub>
 
 </div>
