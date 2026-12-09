@@ -6,7 +6,7 @@
 <img src="https://img.shields.io/badge/M.Sc.%20AI-BTU%20Cottbus-38BDF8?style=flat-square&labelColor=0D1117" />
 <img src="https://img.shields.io/badge/1%20yr-production%20ML-F59E0B?style=flat-square&labelColor=0D1117" />
 <img src="https://img.shields.io/badge/based%20in-Germany%20🇩🇪-A78BFA?style=flat-square&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/open%20to-AI%20%26%20Digitalization%20internships-22C55E?style=flat-square&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/open%20to-AI Engineer%20-22C55E?style=flat-square&labelColor=0D1117" />
 </p>
 
 <a href="https://linkedin.com/in/sai-charan-garikapati-302319233"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
